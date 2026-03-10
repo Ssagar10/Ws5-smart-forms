@@ -1,0 +1,38 @@
+:root {
+    --brand: #019dd5;
+    --danger: #c0392b;
+}
+
+input:focus {
+    outline: 3px solid rgba(1, 157, 213, .25);
+    border-color: var(--brand);
+}
+
+input[aria-invalid=true] {
+    border-color: var(--danger);
+    background: #fff5f5;
+}
+
+.error {
+    color: var(--danger);
+    min-height: 1.2em;
+}
+
+#error-summary {
+    background: #fff3f3;
+    border-left: 6px solid var(--danger);
+    padding: 12px;
+    border-radius: 8px;
+    margin: 0 0 12px;
+}
+
+
+#error-summary:focus {
+    outline: none;
+    border: 2px solid var(--brand);
+}
+
+.visually-hidden {
+    position: absolute;
+    left: -9999px;
+}
